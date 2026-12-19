@@ -1,0 +1,1 @@
+- 2026-12-19: Added comprehensive automated test suite (main_test.go) covering context storage, retrieval filters, validation rules, and HTTP endpoint integration.
